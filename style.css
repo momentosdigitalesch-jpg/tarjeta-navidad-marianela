@@ -95,6 +95,24 @@ body {
     margin: 12px 0 30px;
 }
 
+
+/* LOGO DE MARIANELA */
+.logo-marianela {
+    display: block;
+    width: min(72%, 260px);
+    height: auto;
+    margin: 12px auto 30px;
+    object-fit: contain;
+    filter: drop-shadow(0 5px 10px rgba(75, 52, 20, 0.16));
+}
+
+@media (max-width: 480px) {
+    .logo-marianela {
+        width: min(78%, 230px);
+        margin: 10px auto 25px;
+    }
+}
+
 button {
     padding: 15px 22px;
     background: linear-gradient(145deg, #426b4e, #294c38);
